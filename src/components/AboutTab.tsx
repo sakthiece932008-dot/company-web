@@ -85,15 +85,15 @@ export const AboutTab: React.FC = () => {
                       const target = e.target as HTMLImageElement;
                       const currentSrc = target.src;
                       if (currentSrc.endsWith('.jpeg')) {
-                        target.src = `/team/${member.id}.jpg`;
+                        target.src = `./team/${member.id}.jpg`;
                       } else if (currentSrc.endsWith('.jpg')) {
-                        target.src = `/team/${member.id}.png`;
+                        target.src = `./team/${member.id}.png`;
                       } else if (currentSrc.endsWith('.png')) {
-                        target.src = `/team/${member.id}.webp`;
+                        target.src = `./team/${member.id}.webp`;
                       } else if (currentSrc.endsWith('.webp')) {
-                        target.src = `/team/${member.id}.JPEG`;
+                        target.src = `./team/${member.id}.JPEG`;
                       } else if (currentSrc.endsWith('.JPEG')) {
-                        target.src = `/team/${member.id}.JPG`;
+                        target.src = `./team/${member.id}.JPG`;
                       } else {
                         target.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(
                           member.name
@@ -236,15 +236,15 @@ export const AboutTab: React.FC = () => {
                     )}&background=022c22&color=10b981&bold=true&size=256`;
                     const src = target.src;
                     if (src.endsWith('.jpeg')) {
-                      target.src = `/team/${selectedMember.id}.jpg`;
+                      target.src = `./team/${selectedMember.id}.jpg`;
                     } else if (src.endsWith('.jpg')) {
-                      target.src = `/team/${selectedMember.id}.png`;
+                      target.src = `./team/${selectedMember.id}.png`;
                     } else if (src.endsWith('.png')) {
-                      target.src = `/team/${selectedMember.id}.webp`;
+                      target.src = `./team/${selectedMember.id}.webp`;
                     } else if (src.endsWith('.webp')) {
-                      target.src = `/team/${selectedMember.id}.JPEG`;
+                      target.src = `./team/${selectedMember.id}.JPEG`;
                     } else if (src.endsWith('.JPEG')) {
-                      target.src = `/team/${selectedMember.id}.JPG`;
+                      target.src = `./team/${selectedMember.id}.JPG`;
                     } else {
                       target.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(
                         selectedMember.name

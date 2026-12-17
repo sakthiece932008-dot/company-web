@@ -21,7 +21,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     position: 'Founder & Chief Executive Officer',
     category: 'Founder',
     description: 'Visionary leader behind VIYON Defence Technologies. Directs strategic vision, core defence AI architecture, and partnerships for national security technological independence.',
-    photoUrl: '/team/sakthi-saravanan.jpeg',
+    photoUrl: './team/sakthi-saravanan.jpeg',
     photoSetting: 'Seated comfortably on executive sofa, leading strategic vision & core enterprise direction.',
     email: 'sakthiece932008@gmail.com',
     skills: ['Strategic Defence AI', 'Executive Leadership', 'System Architecture', 'Product Roadmap']
@@ -33,7 +33,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     position: 'Co-Founder & Chief Technology Officer',
     category: 'Co-Founder',
     description: 'Co-founder driving hardware-software integration, autonomous systems engineering, and multi-sensor edge intelligence framework.',
-    photoUrl: '/team/sanjay-deivasigamani.jpeg',
+    photoUrl: './team/sanjay-deivasigamani.jpeg',
     photoSetting: 'Formal blazer in corporate innovation bay, leading hardware-software R&D.',
     skills: ['Embedded Hardware', 'Autonomous Robotics', 'Sensor Fusion', 'System Integration']
   },
@@ -44,7 +44,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     position: 'Lead AI Engineer & Threat Perception Specialist',
     category: 'Engineering',
     description: 'Pioneers real-time deep learning models, neural threat evaluation, and multi-sensor target classification algorithms for CERON OS.',
-    photoUrl: '/team/rubesh-chinnasamy.jpeg',
+    photoUrl: './team/rubesh-chinnasamy.jpeg',
     photoSetting: 'Keynote presentation speaker with microphone at Global Tech Innovate 2024.',
     skills: ['Deep Learning', 'Computer Vision', 'Threat Prediction Models', 'Neural Networks']
   },
@@ -55,7 +55,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     position: 'Lead Software Engineer & CERON OS Platform Architect',
     category: 'Engineering',
     description: 'Architect of CERON OS high-performance core kernel, real-time command dashboard, low-latency data pipelines, and tactical display systems.',
-    photoUrl: '/team/rohith-varatharaj.jpg',
+    photoUrl: './team/rohith-varatharaj.jpg',
     photoSetting: 'Presenting analytics, metric growth and software architecture on digital display.',
     skills: ['CERON OS Architecture', 'Real-Time Systems', 'Full-Stack Tactical UI', 'Low-Latency Pipelines']
   }

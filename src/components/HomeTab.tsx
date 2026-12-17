@@ -27,9 +27,9 @@ export const HomeTab: React.FC<HomeTabProps> = ({ onNavigateTab, onOpenZoya }) =
             className="absolute inset-0 w-full h-full object-cover z-0 transition-opacity duration-700"
             onError={() => setHasVideoError(true)}
           >
-            <source src="/video/intro.mp4" type="video/mp4" />
-            <source src="/video/intro.webm" type="video/webm" />
-            <source src="/video/intro.mov" type="video/quicktime" />
+            <source src="./video/intro.mp4" type="video/mp4" />
+            <source src="./video/intro.webm" type="video/webm" />
+            <source src="./video/intro.mov" type="video/quicktime" />
           </video>
         ) : null}
 
