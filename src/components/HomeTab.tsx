@@ -123,7 +123,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({ onNavigateTab, onOpenZoya }) =
             </div>
             <div>
               <h2 className="text-xl font-bold text-white font-sans">
-                About VIYON Defence Technologies
+                About Viyon Defence Tech
               </h2>
               <p className="text-xs font-mono text-emerald-400">
                 DEEP-TECH DEFENCE STARTUP
